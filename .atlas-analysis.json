@@ -1,0 +1,86 @@
+{
+  "projectType": "saas",
+  "projectName": "Dashi",
+  "projectDescription": "An AI-powered desktop assistant with voice input and chat interface for natural conversations",
+  "theme": "almond",
+  "primaryColor": "#7c7c7c",
+  "lightColor": "#070707",
+  "darkColor": "#c4c4c4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/voice-input",
+              "features/chat-interface",
+              "features/keyboard-shortcuts"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/api-keys",
+              "configuration/mcp-servers",
+              "configuration/settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture",
+              "development/tech-stack"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "development/tauri-commands",
+              "development/react-hooks",
+              "development/client-integration"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/setup",
+              "development/building"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Voice recording and real-time transcription",
+    "Interactive chat interface with streaming AI responses",
+    "Keyboard shortcuts for quick access (Cmd+Opt+V, Cmd+Opt+T)",
+    "Tauri desktop application with native integrations",
+    "Letta AI integration for intelligent responses",
+    "MCP (Model Context Protocol) server support",
+    "Animated UI with Lottie and Framer Motion"
+  ],
+  "publicApiSurface": [
+    "Tauri command: transcribe(audio: Vec<f32>) -> Result<String, String>",
+    "Tauri command: process_audio(audio: Vec<f32>) -> Result<Vec<u8>, String>",
+    "React hook: useVoiceRecorder() -> UseVoiceRecorderResult",
+    "Client function: generate_response(input: string) -> AsyncGenerator",
+    "MCP server manager: McpServerManager component",
+    "Letta client: LettaClient with createStream method"
+  ]
+}
